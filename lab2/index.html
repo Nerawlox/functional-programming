@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Список задач</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+  <h1>Список задач</h1>
+
+  <div class="add-row">
+    <input id="taskInput" type="text" placeholder="Введите новую задачу…" />
+    <button class="btn btn-primary" onclick="handleAdd()">Добавить</button>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all"    onclick="handleFilter('all')">Все</button>
+    <button class="filter-btn"        data-filter="active" onclick="handleFilter('active')">Активные</button>
+    <button class="filter-btn"        data-filter="done"   onclick="handleFilter('done')">Выполненные</button>
+  </div>
+
+  <div class="stats" id="stats"></div>
+  <ul class="task-list" id="taskList"></ul>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
